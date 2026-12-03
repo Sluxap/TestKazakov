@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="mathJournal/mathJournal.vcxproj" Id="266cce66-11c3-46d5-ac88-d052db988322" />
+</Solution>

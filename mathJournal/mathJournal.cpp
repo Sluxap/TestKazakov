@@ -103,8 +103,5 @@ void ReadingFile(string File, int IDcount) {
 		}					
 		ID[y] = ID1;		
 		y++;	
-	}
-	
-	
-
+	}		
 }

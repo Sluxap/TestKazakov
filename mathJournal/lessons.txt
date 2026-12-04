@@ -1,3 +1,0 @@
-123;andrii;ewwew;120;500;1;
-122;george;adgasdga;120;500;1;
-#
